@@ -1,0 +1,132 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Vertical tropical branch -->
+    <path
+        android:fillColor="#8A5E3E"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:pathData="M24,10 L35,10 L33,98 L22,98 Z" />
+    <!-- Green tropical leaves sprouting from branch -->
+    <path
+        android:fillColor="#6BB862"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.0"
+        android:strokeLineJoin="round"
+        android:pathData="M25,22 C13,18 9,10 15,8 C22,7 26,15 25,22 Z" />
+    <path
+        android:fillColor="#7CC873"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.0"
+        android:strokeLineJoin="round"
+        android:pathData="M34,82 C44,78 49,84 44,90 C39,93 34,88 34,82 Z" />
+
+    <!-- Long slender tail curling down right -->
+    <path
+        android:strokeColor="#9C8A7E"
+        android:strokeWidth="5.0"
+        android:strokeLineCap="round"
+        android:pathData="M71,74 C85,78 90,65 86,58 C82,53 77,57 79,63" />
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M71,74 C85,78 90,65 86,58" />
+
+    <!-- Small clinging tarsier body -->
+    <path
+        android:fillColor="#B9A798"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M42,57 C39,69 44,82 57,83 C70,84 76,73 74,60 C72,52 64,49 56,50 Z" />
+    <path
+        android:fillColor="#D9CCC0"
+        android:pathData="M47,64 C46,72 50,79 57,79 C64,79 68,73 67,64 Z" />
+
+    <!-- Big rounded translucent ears -->
+    <path
+        android:fillColor="#B9A798"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:pathData="M37,33 C28,26 30,14 40,18 C46,20 47,27 45,32 Z" />
+    <path
+        android:fillColor="#F0B5BA"
+        android:pathData="M38,30 C33,26 34,19 40,21 C43,23 44,27 43,30 Z" />
+    <path
+        android:fillColor="#B9A798"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:pathData="M79,33 C88,26 86,14 76,18 C70,20 69,27 71,32 Z" />
+    <path
+        android:fillColor="#F0B5BA"
+        android:pathData="M78,30 C83,26 82,19 76,21 C73,23 72,27 73,30 Z" />
+
+    <!-- Round head -->
+    <path
+        android:fillColor="#C5B4A5"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:pathData="M58,22 C73,22 83,32 83,44 C83,56 72,63 58,63 C44,63 33,56 33,44 C33,32 43,22 58,22 Z" />
+
+    <!-- Iconic HUGE golden-amber tarsier eyes -->
+    <path
+        android:fillColor="#F0B038"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:pathData="M47,43 A9.5,9.5 0 1,0 47.01,43 Z" />
+    <path
+        android:fillColor="#2D1F1B"
+        android:pathData="M47,43 A6.2,6.2 0 1,0 47.01,43 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44.5,40 A2.4,2.4 0 1,0 44.51,40 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M49.5,45.5 A1.1,1.1 0 1,0 49.51,45.5 Z" />
+
+    <path
+        android:fillColor="#F0B038"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:pathData="M69,43 A9.5,9.5 0 1,0 69.01,43 Z" />
+    <path
+        android:fillColor="#2D1F1B"
+        android:pathData="M69,43 A6.2,6.2 0 1,0 69.01,43 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M66.5,40 A2.4,2.4 0 1,0 66.51,40 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71.5,45.5 A1.1,1.1 0 1,0 71.51,45.5 Z" />
+
+    <!-- Tiny pink nose & sweet smile -->
+    <path
+        android:fillColor="#E28F96"
+        android:pathData="M56,51 C56,49.5 60,49.5 60,51 C60,52.8 58,53.5 58,53.5 C58,53.5 56,52.8 56,51 Z" />
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.9"
+        android:strokeLineCap="round"
+        android:pathData="M54,56 C56,58.5 60,58.5 62,56" />
+
+    <!-- Long gripping tarsier fingers wrapping the branch -->
+    <path
+        android:fillColor="#B9A798"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.1"
+        android:strokeLineCap="round"
+        android:pathData="M43,62 L28,60 M42,66 L26,65 M42,70 L28,70" />
+    <path
+        android:fillColor="#F0B5BA"
+        android:pathData="M27,60 A2,2 0 1,0 27.01,60 Z" />
+    <path
+        android:fillColor="#F0B5BA"
+        android:pathData="M25,65 A2,2 0 1,0 25.01,65 Z" />
+    <path
+        android:fillColor="#F0B5BA"
+        android:pathData="M27,70 A2,2 0 1,0 27.01,70 Z" />
+</vector>

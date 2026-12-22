@@ -1,0 +1,113 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Ground shadow -->
+    <path
+        android:fillColor="#288A5C3B"
+        android:pathData="M22,90 C22,85 86,85 86,90 C86,95 22,95 22,90 Z" />
+
+    <!-- Plump warm brown body -->
+    <path
+        android:fillColor="#BC8A5F"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M24,68 C22,50 34,36 56,36 C77,36 86,49 85,68 C84,82 74,88 54,88 C34,88 25,82 24,68 Z" />
+
+    <!-- Soft belly highlight -->
+    <path
+        android:fillColor="#D4A87E"
+        android:pathData="M34,74 C34,64 43,59 55,59 C67,59 75,65 74,75 C73,83 64,85 54,85 C42,85 34,82 34,74 Z" />
+
+    <!-- Little rounded ears -->
+    <path
+        android:fillColor="#A47148"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:pathData="M33,38 C28,31 33,24 40,28 C43,30 43,35 40,39 Z" />
+    <path
+        android:fillColor="#A47148"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:pathData="M71,38 C76,31 71,24 64,28 C61,30 61,35 64,39 Z" />
+
+    <!-- Capybara boxy-rounded head -->
+    <path
+        android:fillColor="#C59469"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M30,49 C30,34 40,28 53,28 C67,28 77,35 77,50 C77,63 68,69 53,69 C39,69 30,62 30,49 Z" />
+
+    <!-- Iconic darker brown flat muzzle -->
+    <path
+        android:fillColor="#9A6945"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:pathData="M40,54 C40,47 46,45 53,45 C60,45 66,47 66,54 C66,61 60,65 53,65 C46,65 40,61 40,54 Z" />
+
+    <!-- Nostrils & Y-mouth -->
+    <path
+        android:fillColor="#4A3531"
+        android:pathData="M47,51 A1.8,1.8 0 1,0 47.01,51 Z" />
+    <path
+        android:fillColor="#4A3531"
+        android:pathData="M59,51 A1.8,1.8 0 1,0 59.01,51 Z" />
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M53,54 L53,59 M53,59 C50,62 47,61 46,59 M53,59 C56,62 59,61 60,59" />
+
+    <!-- Chill zen capybara eyes (serene squinted arcs) -->
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M37,43 C39,40 43,40 45,43" />
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M61,43 C63,40 67,40 69,43" />
+
+    <!-- Rosy blush cheeks -->
+    <path
+        android:fillColor="#EE9B9B"
+        android:pathData="M34,50 C34,48 39,48 39,50 C39,52 34,52 34,50 Z" />
+    <path
+        android:fillColor="#EE9B9B"
+        android:pathData="M67,50 C67,48 72,48 72,50 C72,52 67,52 67,50 Z" />
+
+    <!-- Stubby little front paws -->
+    <path
+        android:fillColor="#9A6945"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:pathData="M35,80 C34,85 37,89 42,89 C46,89 48,85 47,80 Z" />
+    <path
+        android:fillColor="#9A6945"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:pathData="M61,80 C60,85 62,89 67,89 C71,89 73,85 72,80 Z" />
+
+    <!-- Famous yuzu tangerine balanced on head -->
+    <path
+        android:fillColor="#FFA229"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:pathData="M53,13 C60,13 64,17 64,22 C64,27 59,30 53,30 C47,30 42,27 42,22 C42,17 46,13 53,13 Z" />
+    <path
+        android:fillColor="#FFCC73"
+        android:pathData="M48,18 A2.2,2.2 0 1,0 48.01,18 Z" />
+    <!-- Tangerine green leaf -->
+    <path
+        android:fillColor="#63B85B"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.9"
+        android:strokeLineJoin="round"
+        android:pathData="M53,14 C55,8 62,8 63,12 C60,15 56,15 53,14 Z" />
+</vector>

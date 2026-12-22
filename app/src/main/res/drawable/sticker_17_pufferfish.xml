@@ -1,0 +1,91 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Radial defensive spikes around balloon body -->
+    <path
+        android:fillColor="#D99B48"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.1"
+        android:strokeLineJoin="round"
+        android:pathData="M54,14 L58,24 L50,24 Z M76,20 L74,31 L67,26 Z M90,37 L81,44 L79,36 Z M92,62 L81,64 L82,56 Z M80,82 L71,77 L77,71 Z M54,94 L50,84 L58,84 Z M28,82 L31,71 L37,77 Z M16,62 L26,56 L27,64 Z M18,37 L29,36 L27,44 Z M32,20 L41,26 L34,31 Z" />
+
+    <!-- Tiny fluttering tail fin on right -->
+    <path
+        android:fillColor="#F5D38E"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M82,49 C90,44 97,46 97,54 C97,62 90,64 82,59 Z" />
+
+    <!-- Big puffed-up round pufferfish balloon body -->
+    <path
+        android:fillColor="#EBB45F"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:pathData="M54,23 A31,31 0 1,0 54.01,23 Z" />
+
+    <!-- Pale creamy-yellow lower belly -->
+    <path
+        android:fillColor="#FFF5D4"
+        android:pathData="M24,57 C33,52 44,56 54,54 C64,52 75,56 84,57 C82,73 69,84 54,84 C39,84 26,73 24,57 Z" />
+
+    <!-- Cute dorsal speckles -->
+    <path
+        android:fillColor="#C98836"
+        android:pathData="M46,32 A3,2.2 0 1,0 46.01,32 Z" />
+    <path
+        android:fillColor="#C98836"
+        android:pathData="M62,34 A2.6,2 0 1,0 62.01,34 Z" />
+    <path
+        android:fillColor="#C98836"
+        android:pathData="M54,28 A2.2,1.6 0 1,0 54.01,28 Z" />
+
+    <!-- Little fluttering side fin -->
+    <path
+        android:fillColor="#F5D38E"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.1"
+        android:strokeLineJoin="round"
+        android:pathData="M64,55 C70,51 76,55 74,61 C71,65 65,62 63,59 Z" />
+
+    <!-- Wide surprised pufferfish eyes -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:pathData="M37,48 A6.2,6.2 0 1,0 37.01,48 Z" />
+    <path
+        android:fillColor="#2D1F1B"
+        android:pathData="M36.5,48 A3.3,3.3 0 1,0 36.51,48 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35.3,46.6 A1.2,1.2 0 1,0 35.31,46.6 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:pathData="M57,48 A6.2,6.2 0 1,0 57.01,48 Z" />
+    <path
+        android:fillColor="#2D1F1B"
+        android:pathData="M56.5,48 A3.3,3.3 0 1,0 56.51,48 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55.3,46.6 A1.2,1.2 0 1,0 55.31,46.6 Z" />
+
+    <!-- Adorable surprised O-mouth & rosy cheeks -->
+    <path
+        android:fillColor="#F0829A"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:pathData="M47,57 A4.2,4.8 0 1,0 47.01,57 Z" />
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M29,56 C29,54.2 34,54.2 34,56 C34,57.8 29,57.8 29,56 Z" />
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M60,56 C60,54.2 65,54.2 65,56 C65,57.8 60,57.8 60,56 Z" />
+</vector>

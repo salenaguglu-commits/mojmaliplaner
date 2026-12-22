@@ -1,0 +1,103 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft icy snow mound shadow -->
+    <path
+        android:fillColor="#3585C4E8"
+        android:pathData="M20,90 C20,85 88,85 88,90 C88,95 20,95 20,90 Z" />
+
+    <!-- Subtle winter ice sparkles (cleanly placed, never overlapping corners!) -->
+    <path
+        android:fillColor="#7EC8F2"
+        android:pathData="M18,24 L19.5,27.5 L23,29 L19.5,30.5 L18,34 L16.5,30.5 L13,29 L16.5,27.5 Z" />
+    <path
+        android:fillColor="#F5C84B"
+        android:pathData="M90,26 L91.3,29 L94.3,30.3 L91.3,31.6 L90,34.6 L88.7,31.6 L85.7,30.3 L88.7,29 Z" />
+
+    <!-- Fluffy feathered snow boots/talons -->
+    <path
+        android:fillColor="#D9E7F2"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:pathData="M38,83 C36,88 39,91 45,91 C49,91 50,87 49,83 Z" />
+    <path
+        android:fillColor="#D9E7F2"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:pathData="M70,83 C72,88 69,91 63,91 C59,91 58,87 59,83 Z" />
+
+    <!-- Plump snow-white owl body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M54,19 C72,19 83,32 84,53 C85,73 74,86 54,86 C34,86 23,73 24,53 C25,32 36,19 54,19 Z" />
+
+    <!-- Folded snow-white wings with soft ice-blue shading -->
+    <path
+        android:fillColor="#EAF4FC"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:strokeLineJoin="round"
+        android:pathData="M28,48 C20,56 19,70 27,78 C33,76 36,66 34,54 Z" />
+    <path
+        android:fillColor="#EAF4FC"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:strokeLineJoin="round"
+        android:pathData="M80,48 C88,56 89,70 81,78 C75,76 72,66 74,54 Z" />
+
+    <!-- Soft frosty feather flecks on chest & wings -->
+    <path
+        android:strokeColor="#9BB0C4"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M42,61 C44,63 46,63 48,61 M60,61 C62,63 64,63 66,61 M50,69 C52,71 56,71 58,69 M40,73 C42,75 44,75 46,73 M62,73 C64,75 66,75 68,73 M25,62 L29,63 M79,63 L83,62" />
+
+    <!-- Soft heart-shaped facial disc -->
+    <path
+        android:fillColor="#F4FAFF"
+        android:pathData="M54,30 C64,25 76,31 76,42 C76,51 64,55 54,53 C44,55 32,51 32,42 C32,31 44,25 54,30 Z" />
+
+    <!-- Luminous golden-amber snowy owl eyes -->
+    <path
+        android:fillColor="#F7C23B"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:pathData="M42,41 A6.8,6.8 0 1,0 42.01,41 Z" />
+    <path
+        android:fillColor="#2D1F1B"
+        android:pathData="M42,41 A3.8,3.8 0 1,0 42.01,41 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40.4,39.3 A1.5,1.5 0 1,0 40.41,39.3 Z" />
+
+    <path
+        android:fillColor="#F7C23B"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:pathData="M66,41 A6.8,6.8 0 1,0 66.01,41 Z" />
+    <path
+        android:fillColor="#2D1F1B"
+        android:pathData="M66,41 A3.8,3.8 0 1,0 66.01,41 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64.4,39.3 A1.5,1.5 0 1,0 64.41,39.3 Z" />
+
+    <!-- Cute rosy cheeks -->
+    <path
+        android:fillColor="#F6B2C6"
+        android:pathData="M33,48 C33,46.2 38,46.2 38,48 C38,49.8 33,49.8 33,48 Z" />
+    <path
+        android:fillColor="#F6B2C6"
+        android:pathData="M70,48 C70,46.2 75,46.2 75,48 C75,49.8 70,49.8 70,48 Z" />
+
+    <!-- Neat dark hooked owl beak -->
+    <path
+        android:fillColor="#4A3531"
+        android:pathData="M50,45 L58,45 L54,52 Z" />
+</vector>

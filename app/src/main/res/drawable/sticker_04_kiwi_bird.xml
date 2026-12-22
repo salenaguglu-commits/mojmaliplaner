@@ -1,0 +1,88 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft mossy ground shadow -->
+    <path
+        android:fillColor="#307A9E5A"
+        android:pathData="M24,90 C24,85 84,85 84,90 C84,95 24,95 24,90 Z" />
+
+    <!-- Back leg & foot -->
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M52,74 L51,87 M44,87 L56,87 M47,87 L43,89" />
+
+    <!-- Front leg & foot -->
+    <path
+        android:fillColor="#D4A373"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M65,75 L66,88 M59,88 L72,88 M63,88 L59,90" />
+
+    <!-- Long slender gently curved kiwi beak pointing left -->
+    <path
+        android:fillColor="#EFD6B2"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M42,46 C29,48 18,54 11,64 C10,66 12,67 15,65 C22,59 32,55 44,54 Z" />
+    <!-- Signature nostrils near tip of beak -->
+    <path
+        android:fillColor="#4A3531"
+        android:pathData="M18,60 A1.2,1.2 0 1,0 18.01,60 Z" />
+
+    <!-- Iconic round fluffy pear-shaped kiwi bird body (wingless!) -->
+    <path
+        android:fillColor="#9E6E47"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M40,42 C41,28 53,23 64,27 C78,31 90,44 90,60 C90,74 78,81 62,81 C46,81 36,72 36,59 C36,53 38,47 40,42 Z" />
+
+    <!-- Fluffy feathered texture layers & warm highlight -->
+    <path
+        android:fillColor="#B8865B"
+        android:pathData="M50,35 C58,31 70,34 78,43 C84,50 85,60 80,67 C74,56 64,46 50,35 Z" />
+    <path
+        android:fillColor="#855936"
+        android:pathData="M42,67 C48,75 62,79 75,75 C78,74 82,71 84,68 C78,77 67,80 56,79 C48,78 43,74 42,67 Z" />
+
+    <!-- Cute feathery hair tufts on back and crown -->
+    <path
+        android:strokeColor="#734A2B"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M62,46 C65,48 67,50 69,53 M70,50 C73,53 75,56 76,60 M56,54 C59,57 62,59 65,61" />
+
+    <!-- Small kiwi whiskers near base of beak -->
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:pathData="M38,48 L33,46 M38,52 L33,53" />
+
+    <!-- Bright adorable glossy eye -->
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M48,43 A3.8,3.8 0 1,0 48.01,43 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46.8,41.6 A1.4,1.4 0 1,0 46.81,41.6 Z" />
+
+    <!-- Rosy blush cheek -->
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M48,50 C48,48 54,48 54,50 C54,52 48,52 48,50 Z" />
+
+    <!-- Tiny fern leaf accent (New Zealand touch!) -->
+    <path
+        android:fillColor="#74B865"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.6"
+        android:pathData="M82,28 C86,21 93,20 94,25 C91,29 86,30 82,28 Z" />
+</vector>

@@ -1,0 +1,147 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft puddle glow underneath -->
+    <path
+        android:fillColor="#33FF9BB0"
+        android:pathData="M24,88 C24,83 84,83 84,88 C84,93 24,93 24,88 Z" />
+
+    <!-- Sweeping tail fin -->
+    <path
+        android:fillColor="#FF9BB0"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M62,72 C76,74 89,67 93,56 C95,50 91,47 86,51 C81,56 76,60 66,61 Z" />
+    <!-- Tail spine -->
+    <path
+        android:fillColor="#FFB7C5"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M62,70 C74,69 83,63 89,55" />
+
+    <!-- Left 3 feathery external gills -->
+    <path
+        android:fillColor="#E95D82"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M26,41 C16,35 11,29 14,25 C17,22 24,27 30,35 Z" />
+    <path
+        android:fillColor="#F06D90"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M24,49 C12,48 7,44 9,40 C11,36 19,39 26,44 Z" />
+    <path
+        android:fillColor="#E95D82"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M26,57 C15,61 11,59 12,55 C13,51 20,51 27,53 Z" />
+
+    <!-- Right 3 feathery external gills -->
+    <path
+        android:fillColor="#E95D82"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M78,41 C88,35 93,29 90,25 C87,22 80,27 74,35 Z" />
+    <path
+        android:fillColor="#F06D90"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M80,49 C92,48 97,44 95,40 C93,36 85,39 78,44 Z" />
+    <path
+        android:fillColor="#E95D82"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M78,57 C89,61 93,59 92,55 C91,51 84,51 77,53 Z" />
+
+    <!-- Chubby body -->
+    <path
+        android:fillColor="#FFB7C5"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M34,62 C32,74 37,84 52,84 C67,84 72,74 70,62 Z" />
+
+    <!-- Soft cream-pink belly -->
+    <path
+        android:fillColor="#FFE3EA"
+        android:pathData="M41,66 C40,75 44,81 52,81 C60,81 64,75 63,66 Z" />
+
+    <!-- Cute little feet -->
+    <path
+        android:fillColor="#FFB7C5"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:strokeLineJoin="round"
+        android:pathData="M36,76 C31,79 30,85 35,86 C39,87 42,83 42,79 Z" />
+    <path
+        android:fillColor="#FFB7C5"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:strokeLineJoin="round"
+        android:pathData="M68,76 C73,79 74,85 69,86 C65,87 62,83 62,79 Z" />
+
+    <!-- Wide rounded head -->
+    <path
+        android:fillColor="#FFC4D0"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M52,26 C69,26 81,36 81,49 C81,62 69,70 52,70 C35,70 23,62 23,49 C23,36 35,26 52,26 Z" />
+
+    <!-- Forehead subtle highlight -->
+    <path
+        android:fillColor="#FFE5EC"
+        android:pathData="M44,32 C50,30 58,31 61,35 C55,34 49,34 44,36 Z" />
+
+    <!-- Rosy cheeks -->
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M32,54 C32,51.5 39,51.5 39,54 C39,56.5 32,56.5 32,54 Z" />
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M65,54 C65,51.5 72,51.5 72,54 C72,56.5 65,56.5 65,54 Z" />
+
+    <!-- Glossy eyes -->
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M39,46 A4.2,4.2 0 1,0 39.01,46 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37.6,44.4 A1.5,1.5 0 1,0 37.61,44.4 Z" />
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M65,46 A4.2,4.2 0 1,0 65.01,46 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M63.6,44.4 A1.5,1.5 0 1,0 63.61,44.4 Z" />
+
+    <!-- Wide happy axolotl smile -->
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M42,55 C46,60 58,60 62,55" />
+
+    <!-- Tiny floating water bubbles -->
+    <path
+        android:fillColor="#B3E5FC"
+        android:strokeColor="#64B5F6"
+        android:strokeWidth="1.2"
+        android:pathData="M85,20 A3.5,3.5 0 1,0 85.01,20 Z" />
+    <path
+        android:fillColor="#E1F5FE"
+        android:strokeColor="#64B5F6"
+        android:strokeWidth="1.0"
+        android:pathData="M20,18 A2.5,2.5 0 1,0 20.01,18 Z" />
+</vector>

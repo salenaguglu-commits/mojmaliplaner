@@ -1,0 +1,126 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Ground shadow -->
+    <path
+        android:fillColor="#265A2E26"
+        android:pathData="M20,92 C20,88 88,88 88,92 C88,96 20,96 20,92 Z" />
+
+    <!-- Back legs with white socks -->
+    <path
+        android:fillColor="#FFF8F0"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:pathData="M41,70 L41,89 L48,89 L49,70 Z" />
+    <path
+        android:fillColor="#FFF8F0"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:pathData="M73,70 L74,89 L81,89 L81,70 Z" />
+
+    <!-- Cute tail with dark tuft -->
+    <path
+        android:strokeColor="#5A2E26"
+        android:strokeWidth="3.0"
+        android:strokeLineCap="round"
+        android:pathData="M84,59 C90,62 92,69 90,74" />
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M88,73 C88,71 93,71 93,75 C93,78 88,78 88,73 Z" />
+
+    <!-- Velvety mahogany-brown body & graceful giraffe-like neck -->
+    <path
+        android:fillColor="#6F3931"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M31,34 C33,24 44,23 48,34 L52,50 C62,48 77,49 84,56 C87,62 85,74 75,75 L42,75 C32,75 29,64 31,52 Z" />
+
+    <!-- Front legs with white-and-mahogany zebra stripes -->
+    <path
+        android:fillColor="#FFF8F0"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:pathData="M34,70 L34,90 L42,90 L43,70 Z" />
+    <path
+        android:fillColor="#FFF8F0"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:pathData="M65,69 L65,90 L73,90 L74,69 Z" />
+
+    <!-- Signature white zebra stripes on okapi hindquarters & upper legs -->
+    <path
+        android:fillColor="#FFF8F0"
+        android:pathData="M65,57 L82,56 L83,60 L65,61 Z" />
+    <path
+        android:fillColor="#FFF8F0"
+        android:pathData="M66,64 L84,63 L83,67 L66,68 Z" />
+    <path
+        android:fillColor="#5A2E26"
+        android:pathData="M35,73 L42,73 L42,76 L35,76 Z" />
+    <path
+        android:fillColor="#5A2E26"
+        android:pathData="M35,79 L42,79 L42,82 L35,82 Z" />
+    <path
+        android:fillColor="#5A2E26"
+        android:pathData="M66,73 L73,73 L73,76 L66,76 Z" />
+    <path
+        android:fillColor="#5A2E26"
+        android:pathData="M66,79 L73,79 L73,82 L66,82 Z" />
+
+    <!-- Little hooves -->
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M34,87 L42,87 L42,91 L34,91 Z" />
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M65,87 L73,87 L73,91 L65,91 Z" />
+
+    <!-- Large rounded okapi ears & small ossicones -->
+    <path
+        android:fillColor="#7D4339"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:pathData="M34,26 C26,18 29,11 37,16 C40,18 40,22 39,25 Z" />
+    <path
+        android:fillColor="#7D4339"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:pathData="M47,26 C55,18 52,11 44,16 C41,18 41,22 42,25 Z" />
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M38,24 L37,18 M44,24 L45,18" />
+
+    <!-- Pale cream face & tapered muzzle -->
+    <path
+        android:fillColor="#F5E6D3"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M31,26 C35,21 46,21 50,27 C52,33 49,40 42,42 C34,43 22,42 20,37 C18,32 25,29 31,26 Z" />
+    <!-- Dark nose tip -->
+    <path
+        android:fillColor="#4A3531"
+        android:pathData="M20,35 C20,32 24,32 25,35 C25,38 22,39 20,38 Z" />
+
+    <!-- Playful long okapi tongue peeking out! -->
+    <path
+        android:fillColor="#DC6E92"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M23,39 C17,42 15,47 19,48 C23,49 26,44 27,40 Z" />
+
+    <!-- Glossy eye -->
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M37,31 A3.3,3.3 0 1,0 37.01,31 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,29.8 A1.2,1.2 0 1,0 36.01,29.8 Z" />
+</vector>

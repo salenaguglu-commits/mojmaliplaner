@@ -1,0 +1,121 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Diagonal tree branch -->
+    <path
+        android:fillColor="#8C5E3C"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M8,32 L98,18 L100,28 L10,42 Z" />
+
+    <!-- Fresh green leaves on branch -->
+    <path
+        android:fillColor="#6EC064"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.0"
+        android:pathData="M82,21 C85,11 94,9 97,15 C94,20 87,22 82,21 Z" />
+    <path
+        android:fillColor="#7FD174"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.0"
+        android:pathData="M18,32 C12,24 16,15 23,17 C26,21 24,28 18,32 Z" />
+
+    <!-- Back clinging limbs wrapping branch -->
+    <path
+        android:fillColor="#8B7767"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M31,49 C26,38 28,27 34,25 C39,24 41,34 42,46 Z" />
+    <path
+        android:fillColor="#8B7767"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M73,44 C76,32 74,21 68,20 C62,19 61,30 61,42 Z" />
+
+    <!-- Cozy round hanging sloth body -->
+    <path
+        android:fillColor="#A99482"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M31,55 C31,42 46,38 62,40 C78,42 84,54 81,69 C78,83 66,89 51,88 C36,87 31,74 31,55 Z" />
+
+    <!-- Subtle moss-green tint tuft on fur (fun trivia detail!) -->
+    <path
+        android:fillColor="#84B878"
+        android:pathData="M62,78 C67,75 74,74 76,78 C73,83 66,83 62,78 Z" />
+
+    <!-- Front hugging limbs & curved claws over branch -->
+    <path
+        android:fillColor="#A99482"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M37,54 C33,42 36,27 42,26 C47,26 48,38 49,50 Z" />
+    <path
+        android:fillColor="#A99482"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M67,49 C71,36 72,22 65,21 C59,21 58,34 57,46 Z" />
+    <!-- Cute curved sloth claws -->
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M40,26 C41,22 44,22 45,26 M63,21 C64,17 67,17 68,21" />
+
+    <!-- Round sloth head tucked cozy -->
+    <path
+        android:fillColor="#B8A392"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:pathData="M48,47 C61,47 70,56 70,67 C70,78 60,86 48,86 C36,86 26,78 26,67 C26,56 35,47 48,47 Z" />
+
+    <!-- Cream sloth face disc -->
+    <path
+        android:fillColor="#F5EBDC"
+        android:pathData="M48,52 C59,52 66,59 66,68 C66,77 58,83 48,83 C38,83 30,77 30,68 C30,59 37,52 48,52 Z" />
+
+    <!-- Iconic dark cocoa eye masks -->
+    <path
+        android:fillColor="#6A5243"
+        android:pathData="M33,64 C33,59 42,59 44,64 C45,69 39,72 35,70 C32,68 33,66 33,64 Z" />
+    <path
+        android:fillColor="#6A5243"
+        android:pathData="M63,64 C63,59 54,59 52,64 C51,69 57,72 61,70 C64,68 63,66 63,64 Z" />
+
+    <!-- Sleepy peaceful smiling eyes -->
+    <path
+        android:strokeColor="#FFF8EE"
+        android:strokeWidth="2.3"
+        android:strokeLineCap="round"
+        android:pathData="M36,65 C38,63 41,63 42,65" />
+    <path
+        android:strokeColor="#FFF8EE"
+        android:strokeWidth="2.3"
+        android:strokeLineCap="round"
+        android:pathData="M54,65 C55,63 58,63 60,65" />
+
+    <!-- Rosy cheeks, oval nose & gentle smile -->
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M34,73 C34,71.2 39,71.2 39,73 C39,74.8 34,74.8 34,73 Z" />
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M57,73 C57,71.2 62,71.2 62,73 C62,74.8 57,74.8 57,73 Z" />
+    <path
+        android:fillColor="#4A3531"
+        android:pathData="M45,69 C45,67 51,67 51,69 C51,71.5 49.5,72.5 48,72.5 C46.5,72.5 45,71.5 45,69 Z" />
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.1"
+        android:strokeLineCap="round"
+        android:pathData="M43,75 C46,78.5 50,78.5 53,75" />
+</vector>

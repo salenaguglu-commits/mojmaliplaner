@@ -17,6 +17,7 @@ data class StickerAnimal(
     val triviaSr: List<String>,
     val triviaEn: List<String>,
     val emoji: String,
+    @DrawableRes val drawableRes: Int,
     val unlocksPet: Boolean = false
 )
 
@@ -29,7 +30,8 @@ object StickerCatalog {
             rarity = StickerRarity.LEGENDARY,
             triviaSr = listOf("Zovu ga i 'vodeni pas'.", "Može da obnovi svoje telo!", "Zauvek ostaje u obliku bebe."),
             triviaEn = listOf("Also known as the 'water dog'.", "Can regenerate its body parts!", "Remains in its baby form forever."),
-            emoji = "🦎",
+            emoji = "🩷",
+            drawableRes = R.drawable.sticker_01_axolotl,
             unlocksPet = true
         ),
         StickerAnimal(
@@ -39,7 +41,8 @@ object StickerCatalog {
             rarity = StickerRarity.LEGENDARY,
             triviaSr = listOf("Najveći glodar na svetu.", "Obožava da se kupa!", "Svi ostali ljubimci je vole."),
             triviaEn = listOf("The largest rodent in the world.", "Loves to take baths!", "All other animals love them."),
-            emoji = "🐹",
+            emoji = "🍊",
+            drawableRes = R.drawable.sticker_02_capybara,
             unlocksPet = true
         ),
         StickerAnimal(
@@ -50,6 +53,7 @@ object StickerCatalog {
             triviaSr = listOf("Jednorog iz mora.", "Rog je zapravo dugačak zub.", "Živi u hladnom arktičkom okeanu."),
             triviaEn = listOf("The unicorn of the sea.", "The horn is actually a long tooth.", "Lives in the cold Arctic ocean."),
             emoji = "🐳",
+            drawableRes = R.drawable.sticker_03_narwhal,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -59,7 +63,8 @@ object StickerCatalog {
             rarity = StickerRarity.COMMON,
             triviaSr = listOf("Ne može da leti.", "Ima nozdrve na vrhu kljuna.", "Spava i do 20 sati dnevno!"),
             triviaEn = listOf("Cannot fly.", "Has nostrils at the tip of its beak.", "Sleeps up to 20 hours a day!"),
-            emoji = "🥝",
+            emoji = "🐦",
+            drawableRes = R.drawable.sticker_04_kiwi_bird,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -69,7 +74,8 @@ object StickerCatalog {
             rarity = StickerRarity.RARE,
             triviaSr = listOf("Kljun patke, rep dabra.", "Leže jaja iako je sisar!", "Svetli u mraku pod UV svetlom."),
             triviaEn = listOf("Duck bill, beaver tail.", "Lays eggs even though it's a mammal!", "Glows under UV light."),
-            emoji = "🦆",
+            emoji = "🦫",
+            drawableRes = R.drawable.sticker_05_platypus,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -79,7 +85,8 @@ object StickerCatalog {
             rarity = StickerRarity.LEGENDARY,
             triviaSr = listOf("Ima rep dug kao i njeno telo.", "Najviše voli bambus.", "Spava na drveću."),
             triviaEn = listOf("Tail is as long as its body.", "Loves bamboo the most.", "Sleeps in trees."),
-            emoji = "🐼",
+            emoji = "🦊",
+            drawableRes = R.drawable.sticker_06_red_panda,
             unlocksPet = true
         ),
         StickerAnimal(
@@ -90,6 +97,7 @@ object StickerCatalog {
             triviaSr = listOf("Oči su mu veće od mozga.", "Može da okrene glavu za 180 stepeni.", "Ima jako duge prste."),
             triviaEn = listOf("Eyes are larger than its brain.", "Can turn its head 180 degrees.", "Has very long fingers."),
             emoji = "🐒",
+            drawableRes = R.drawable.sticker_07_tarsier,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -99,7 +107,8 @@ object StickerCatalog {
             rarity = StickerRarity.RARE,
             triviaSr = listOf("Rođak žirafe.", "Ima noge kao zebra.", "Jezik mu je toliko dug da može njime da očisti uši!"),
             triviaEn = listOf("Cousin of the giraffe.", "Has legs like a zebra.", "Tongue so long it can clean its own ears!"),
-            emoji = "🦓",
+            emoji = "🦒",
+            drawableRes = R.drawable.sticker_08_okapi,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -109,7 +118,8 @@ object StickerCatalog {
             rarity = StickerRarity.COMMON,
             triviaSr = listOf("Najsrećnija životinja na svetu.", "Stalno se 'smeje'.", "Živi u Australiji."),
             triviaEn = listOf("The happiest animal in the world.", "Always appears to be 'smiling'.", "Lives in Australia."),
-            emoji = "🐻",
+            emoji = "🦘",
+            drawableRes = R.drawable.sticker_09_quokka,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -119,7 +129,8 @@ object StickerCatalog {
             rarity = StickerRarity.RARE,
             triviaSr = listOf("Telo mu je prekriveno krljuštima.", "Kada se uplaši, umota se u lopticu.", "Nema zube."),
             triviaEn = listOf("Body is covered in scales.", "Rolls into a ball when scared.", "Has no teeth."),
-            emoji = "🦔",
+            emoji = "🛡️",
+            drawableRes = R.drawable.sticker_10_pangolin,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -130,6 +141,7 @@ object StickerCatalog {
             triviaSr = listOf("Najmanja lisica na svetu.", "Ima ogromne uši da bi se hladila.", "Spava preko dana u pesku."),
             triviaEn = listOf("Smallest fox in the world.", "Has huge ears to cool down.", "Sleeps in the sand during the day."),
             emoji = "🦊",
+            drawableRes = R.drawable.sticker_11_fennec_fox,
             unlocksPet = true
         ),
         StickerAnimal(
@@ -140,6 +152,7 @@ object StickerCatalog {
             triviaSr = listOf("Kreće se izuzetno sporo.", "Na krznu mu rastu zelene alge.", "Skoro ceo život provede viseći naopako."),
             triviaEn = listOf("Moves extremely slowly.", "Green algae grows in its fur.", "Spends almost its whole life hanging upside down."),
             emoji = "🦥",
+            drawableRes = R.drawable.sticker_12_sloth,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -149,7 +162,8 @@ object StickerCatalog {
             rarity = StickerRarity.RARE,
             triviaSr = listOf("Nežni džin iz vode.", "Jede samo morsku travu.", "Srodnik je slona!"),
             triviaEn = listOf("Gentle giant of the water.", "Eats only sea grass.", "A distant relative of the elephant!"),
-            emoji = "🐄",
+            emoji = "🌊",
+            drawableRes = R.drawable.sticker_13_manatee,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -159,7 +173,8 @@ object StickerCatalog {
             rarity = StickerRarity.COMMON,
             triviaSr = listOf("Izgleda vrlo 'tužno'.", "Nema kosti ni mišiće.", "Živi jako duboko u okeanu gde je ogroman pritisak."),
             triviaEn = listOf("Looks very 'sad'.", "Has no bones or muscles.", "Lives very deep in the ocean under immense pressure."),
-            emoji = "🫠💧",
+            emoji = "🐟",
+            drawableRes = R.drawable.sticker_14_blobfish,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -169,7 +184,8 @@ object StickerCatalog {
             rarity = StickerRarity.RARE,
             triviaSr = listOf("Kljun joj izgleda kao stara cipela.", "Veoma je visoka i može dugo da stoji potpuno nepomična.", "Ponekad zvuči kao mitraljez kada klepeće kljunom!"),
             triviaEn = listOf("Beak looks like an old shoe.", "Very tall and can stand perfectly still for a long time.", "Sometimes sounds like a machine gun when clattering its beak!"),
-            emoji = "🦩",
+            emoji = "🪶",
+            drawableRes = R.drawable.sticker_15_shoebill,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -180,6 +196,7 @@ object StickerCatalog {
             triviaSr = listOf("Ima male peraje koje podsećaju na uši slončeta Damba.", "Živi na najvećim dubinama mora.", "Nema mastilo!"),
             triviaEn = listOf("Has small fins resembling the ears of Dumbo the elephant.", "Lives at extreme ocean depths.", "Does not produce ink!"),
             emoji = "🐙",
+            drawableRes = R.drawable.sticker_16_dumbo_octopus,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -190,6 +207,7 @@ object StickerCatalog {
             triviaSr = listOf("Kada se uplaši, napumpa se kao balon!", "Ima bodlje koje je štite.", "Jako loše pliva."),
             triviaEn = listOf("Inflates like a balloon when scared!", "Has protective spines.", "A very clumsy swimmer."),
             emoji = "🐡",
+            drawableRes = R.drawable.sticker_17_pufferfish,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -200,6 +218,7 @@ object StickerCatalog {
             triviaSr = listOf("Može da menja boju kože.", "Oči mu se kreću nezavisno jedno od drugog.", "Jezik mu je brži od metka!"),
             triviaEn = listOf("Can change its skin color.", "Eyes move independently of each other.", "Its tongue shoots out faster than a bullet!"),
             emoji = "🦎",
+            drawableRes = R.drawable.sticker_18_chameleon,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -209,7 +228,8 @@ object StickerCatalog {
             rarity = StickerRarity.COMMON,
             triviaSr = listOf("Ima sopstveni oklop.", "U slučaju opasnosti smota se u savršenu loptu.", "Spava do 16 sati dnevno."),
             triviaEn = listOf("Has its own armor.", "Rolls into a perfect ball when in danger.", "Sleeps up to 16 hours a day."),
-            emoji = "🦔",
+            emoji = "🐾",
+            drawableRes = R.drawable.sticker_19_armadillo,
             unlocksPet = false
         ),
         StickerAnimal(
@@ -219,7 +239,8 @@ object StickerCatalog {
             rarity = StickerRarity.LEGENDARY,
             triviaSr = listOf("Ima prelepo potpuno belo perje.", "Lovi plen čak i ispod debelog snega.", "Hedviga iz Harija Potera je bila Snežna Sova!"),
             triviaEn = listOf("Has beautiful pure white feathers.", "Hunts prey even under thick snow.", "Hedwig from Harry Potter was a Snowy Owl!"),
-            emoji = "🦉❄️",
+            emoji = "🦉",
+            drawableRes = R.drawable.sticker_20_snowy_owl,
             unlocksPet = true
         )
     )

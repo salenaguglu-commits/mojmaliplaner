@@ -1,0 +1,142 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Ground shadow -->
+    <path
+        android:fillColor="#288C6229"
+        android:pathData="M16,89 C16,84 92,84 92,89 C92,94 16,94 16,89 Z" />
+
+    <!-- Long thick tapered scaly tail curving gracefully right -->
+    <path
+        android:fillColor="#C68E45"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M66,64 C78,66 89,70 96,77 C97,81 90,85 78,83 C69,82 62,77 58,72 Z" />
+
+    <!-- Cream-tan smooth underbelly & digging legs -->
+    <path
+        android:fillColor="#EBD1A7"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M34,68 C33,77 35,86 41,87 C46,87 47,80 47,75 L58,75 C58,82 60,87 66,87 C71,87 72,78 70,69 Z" />
+    <!-- Cute digging claws -->
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M36,86 L33,89 M39,87 L37,90 M62,86 L59,89 M65,87 L63,90" />
+
+    <!-- Elongated pointed pangolin head & snout -->
+    <path
+        android:fillColor="#EBD1A7"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M36,46 C26,48 16,56 12,63 C11,66 15,69 22,68 C31,66 39,65 44,61 Z" />
+    <!-- Cute dark nose tip & smiling mouth -->
+    <path
+        android:fillColor="#4A3531"
+        android:pathData="M12,63 A2.3,2.3 0 1,0 12.01,63 Z" />
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M16,66 C20,67 24,66 26,64" />
+
+    <!-- Arched armored back dome -->
+    <path
+        android:fillColor="#D49E52"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M29,48 C34,32 50,25 66,31 C79,36 84,51 80,66 C74,73 59,74 44,70 C36,68 32,60 29,48 Z" />
+
+    <!-- Signature overlapping diamond/pinecone pangolin scales (3 distinct rows!) -->
+    <!-- Row 1 (top ridge) -->
+    <path
+        android:fillColor="#B87E34"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.9"
+        android:strokeLineJoin="round"
+        android:pathData="M42,36 L50,31 L54,39 L46,43 Z" />
+    <path
+        android:fillColor="#C68E45"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.9"
+        android:strokeLineJoin="round"
+        android:pathData="M53,33 L62,32 L65,41 L56,43 Z" />
+    <path
+        android:fillColor="#B87E34"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.9"
+        android:strokeLineJoin="round"
+        android:pathData="M64,37 L73,39 L74,48 L65,47 Z" />
+
+    <!-- Row 2 (middle flank) -->
+    <path
+        android:fillColor="#E2AE62"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.9"
+        android:strokeLineJoin="round"
+        android:pathData="M36,47 L45,44 L48,53 L39,55 Z" />
+    <path
+        android:fillColor="#B87E34"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.9"
+        android:strokeLineJoin="round"
+        android:pathData="M47,45 L56,44 L59,54 L50,55 Z" />
+    <path
+        android:fillColor="#E2AE62"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.9"
+        android:strokeLineJoin="round"
+        android:pathData="M59,46 L68,47 L70,56 L61,56 Z" />
+    <path
+        android:fillColor="#B87E34"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.9"
+        android:strokeLineJoin="round"
+        android:pathData="M70,51 L78,54 L78,63 L70,61 Z" />
+
+    <!-- Row 3 (lower flank & tail scales) -->
+    <path
+        android:fillColor="#C68E45"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.9"
+        android:strokeLineJoin="round"
+        android:pathData="M43,58 L52,57 L54,66 L45,66 Z" />
+    <path
+        android:fillColor="#E2AE62"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.9"
+        android:strokeLineJoin="round"
+        android:pathData="M55,58 L64,59 L65,68 L56,67 Z" />
+    <path
+        android:fillColor="#B87E34"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M72,68 L81,70 L81,78 L72,76 Z" />
+    <path
+        android:fillColor="#E2AE62"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M82,72 L90,75 L88,81 L81,79 Z" />
+
+    <!-- Cute glossy eye & rosy cheek on head -->
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M27,54 A3.2,3.2 0 1,0 27.01,54 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,52.8 A1.1,1.1 0 1,0 26.01,52.8 Z" />
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M27,60 C27,58.3 32,58.3 32,60 C32,61.7 27,61.7 27,60 Z" />
+</vector>

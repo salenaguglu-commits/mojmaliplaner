@@ -1,0 +1,88 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Marsh puddle shadow -->
+    <path
+        android:fillColor="#2C7C93A6"
+        android:pathData="M26,93 C26,89 82,89 82,93 C82,97 26,97 26,93 Z" />
+
+    <!-- Tall slender stork legs -->
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="3.0"
+        android:strokeLineCap="round"
+        android:pathData="M50,74 L48,92 M42,92 L54,92 M62,74 L64,92 M58,92 L70,92" />
+
+    <!-- Plump slate-blue-gray body -->
+    <path
+        android:fillColor="#7B93A8"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M40,56 C40,44 52,40 65,45 C79,50 85,63 82,73 C78,80 65,81 53,80 C43,79 39,69 40,56 Z" />
+
+    <!-- Lighter silver-gray chest & wing fold -->
+    <path
+        android:fillColor="#B3C4D3"
+        android:pathData="M43,58 C43,51 50,49 56,53 C60,57 60,70 55,76 C47,76 42,68 43,58 Z" />
+    <path
+        android:fillColor="#637A8E"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.1"
+        android:strokeLineJoin="round"
+        android:pathData="M56,54 C67,52 77,58 79,70 C73,75 63,75 56,69 Z" />
+
+    <!-- Quirky spiky shoebill head crest feathers! -->
+    <path
+        android:fillColor="#7B93A8"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M58,23 L69,11 L65,24 L76,18 L67,29 Z" />
+
+    <!-- Rounded head & neck -->
+    <path
+        android:fillColor="#8CA4B8"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M37,35 C37,22 47,17 58,20 C67,22 70,32 67,42 C65,49 58,52 50,52 C41,52 37,45 37,35 Z" />
+
+    <!-- Iconic HUGE clog/shoe-shaped tan beak! -->
+    <path
+        android:fillColor="#DFC394"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M42,29 C30,27 16,32 13,43 C11,50 17,57 26,56 C33,55 41,51 45,45 Z" />
+    <!-- Characteristic hooked beak tip & mottled mark -->
+    <path
+        android:fillColor="#C6A673"
+        android:pathData="M14,45 C14,49 18,54 24,54 C20,51 18,47 18,44 Z" />
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M17,48 C25,51 35,47 42,41" />
+
+    <!-- Expressive golden-yellow shoebill eye -->
+    <path
+        android:fillColor="#F5C84B"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.0"
+        android:pathData="M49,32 A4.5,4.5 0 1,0 49.01,32 Z" />
+    <path
+        android:fillColor="#2D1F1B"
+        android:pathData="M48.5,32 A2.4,2.4 0 1,0 48.51,32 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47.4,30.8 A1.0,1.0 0 1,0 47.41,30.8 Z" />
+
+    <!-- Cute rosy cheek -->
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M53,39 C53,37.2 58,37.2 58,39 C58,40.8 53,40.8 53,39 Z" />
+</vector>

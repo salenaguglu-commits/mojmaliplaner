@@ -1,0 +1,121 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Warm desert shadow -->
+    <path
+        android:fillColor="#2A9E6555"
+        android:pathData="M16,89 C16,84 92,84 92,89 C92,94 16,94 16,89 Z" />
+
+    <!-- Pointed banded armadillo tail on right -->
+    <path
+        android:fillColor="#C68978"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M78,66 C87,68 95,73 96,79 C91,82 82,78 75,73 Z" />
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.7"
+        android:pathData="M84,69 L82,76 M90,72 L88,79" />
+
+    <!-- Short sturdy armadillo legs -->
+    <path
+        android:fillColor="#E5B8A8"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M38,72 L37,87 L45,87 L47,72 Z M64,72 L64,87 L72,87 L73,72 Z" />
+
+    <!-- Big upright rabbit-like armadillo ears! -->
+    <path
+        android:fillColor="#E5B8A8"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M31,45 C25,35 26,24 32,24 C38,24 39,35 37,45 Z" />
+    <path
+        android:fillColor="#F4A5B5"
+        android:pathData="M31,42 C28,36 29,29 32,29 C35,29 36,36 34,42 Z" />
+    <path
+        android:fillColor="#E5B8A8"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M39,44 C38,34 42,25 47,27 C51,29 49,39 45,45 Z" />
+
+    <!-- Long cute armadillo snout & head facing left -->
+    <path
+        android:fillColor="#ECC2B2"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M38,44 C28,46 15,54 12,62 C11,66 16,70 25,69 C34,68 42,66 46,60 Z" />
+    <!-- Armored head shield plate -->
+    <path
+        android:fillColor="#C68978"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.0"
+        android:pathData="M24,50 C29,46 37,44 41,47 C38,51 31,53 24,50 Z" />
+    <!-- Cute nose tip -->
+    <path
+        android:fillColor="#4A3531"
+        android:pathData="M13,62 A2.3,2.3 0 1,0 13.01,62 Z" />
+
+    <!-- Smooth domed terracotta-rose armadillo carapace shell -->
+    <path
+        android:fillColor="#C68978"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M34,53 C38,34 54,28 69,34 C83,40 87,56 84,72 C76,75 45,75 35,71 C33,66 33,59 34,53 Z" />
+
+    <!-- Signature hinged vertical armored bands across middle of shell! -->
+    <path
+        android:fillColor="#DFAA98"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.1"
+        android:pathData="M50,32 C52,45 52,61 50,73 L57,73 C59,61 59,45 57,32 Z" />
+    <path
+        android:fillColor="#B07160"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.1"
+        android:pathData="M58,32 C60,45 60,61 58,73 L65,73 C67,61 67,45 65,33 Z" />
+    <path
+        android:fillColor="#DFAA98"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.1"
+        android:pathData="M66,34 C68,46 68,61 66,73 L73,73 C75,61 75,47 73,37 Z" />
+
+    <!-- Cute subtle tile dots on front & rear shell shields -->
+    <path
+        android:fillColor="#E9BEAE"
+        android:pathData="M42,49 A2.2,2.2 0 1,0 42.01,49 Z" />
+    <path
+        android:fillColor="#E9BEAE"
+        android:pathData="M43,60 A2.2,2.2 0 1,0 43.01,60 Z" />
+    <path
+        android:fillColor="#E9BEAE"
+        android:pathData="M78,51 A2.2,2.2 0 1,0 78.01,51 Z" />
+    <path
+        android:fillColor="#E9BEAE"
+        android:pathData="M79,62 A2.2,2.2 0 1,0 79.01,62 Z" />
+
+    <!-- Glossy eye, rosy cheek & happy smile -->
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M28,56 A3.3,3.3 0 1,0 28.01,56 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M27,54.8 A1.1,1.1 0 1,0 27.01,54.8 Z" />
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M27,62 C27,60.3 32,60.3 32,62 C32,63.7 27,63.7 27,62 Z" />
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.9"
+        android:strokeLineCap="round"
+        android:pathData="M16,66 C20,68 24,67 26,65" />
+</vector>

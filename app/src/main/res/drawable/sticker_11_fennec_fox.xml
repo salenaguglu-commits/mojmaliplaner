@@ -1,0 +1,113 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Desert sand shadow -->
+    <path
+        android:fillColor="#2AD9A566"
+        android:pathData="M22,90 C22,85 86,85 86,90 C86,95 22,95 22,90 Z" />
+
+    <!-- Fluffy cream fox tail curving right -->
+    <path
+        android:fillColor="#F4D3A4"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M62,79 C77,82 93,74 93,62 C93,54 85,52 79,57 C74,62 72,69 64,70 Z" />
+    <!-- Dark sandy-brown tail tip -->
+    <path
+        android:fillColor="#9A6E4A"
+        android:pathData="M84,54 C89,53 93,58 92,64 C87,63 83,59 84,54 Z" />
+
+    <!-- Small delicate fennec body -->
+    <path
+        android:fillColor="#F4D3A4"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M37,65 C35,77 41,88 53,88 C65,88 71,77 69,65 Z" />
+    <!-- Cream chest fluff -->
+    <path
+        android:fillColor="#FFF7E9"
+        android:pathData="M43,66 C42,76 46,84 53,84 C60,84 64,76 63,66 Z" />
+
+    <!-- Tiny paws -->
+    <path
+        android:fillColor="#FFF7E9"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.1"
+        android:pathData="M42,81 C39,85 41,89 45,89 C48,89 49,85 48,81 Z" />
+    <path
+        android:fillColor="#FFF7E9"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.1"
+        android:pathData="M64,81 C67,85 65,89 61,89 C58,89 57,85 58,81 Z" />
+
+    <!-- Signature HUGE fennec ears fanning wide out! -->
+    <path
+        android:fillColor="#F4D3A4"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M34,47 C21,39 8,24 12,15 C16,7 34,19 46,34 Z" />
+    <path
+        android:fillColor="#F8B8C4"
+        android:pathData="M33,43 C24,36 15,25 17,20 C20,16 32,24 41,35 Z" />
+
+    <path
+        android:fillColor="#F4D3A4"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M72,47 C85,39 98,24 94,15 C90,7 72,19 60,34 Z" />
+    <path
+        android:fillColor="#F8B8C4"
+        android:pathData="M73,43 C82,36 91,25 89,20 C86,16 74,24 65,35 Z" />
+
+    <!-- Cute fox head -->
+    <path
+        android:fillColor="#F7DCBA"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M53,31 C66,31 76,41 75,52 C74,63 63,70 53,70 C43,70 32,63 31,52 C30,41 40,31 53,31 Z" />
+
+    <!-- Soft white cheeks & muzzle -->
+    <path
+        android:fillColor="#FFF8EE"
+        android:pathData="M34,55 C34,50 42,50 48,54 L53,53 L58,54 C64,50 72,50 72,55 C72,63 62,68 53,68 C44,68 34,63 34,55 Z" />
+
+    <!-- Big sparkling eyes -->
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M43,50 A3.8,3.8 0 1,0 43.01,50 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41.8,48.6 A1.4,1.4 0 1,0 41.81,48.6 Z" />
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M63,50 A3.8,3.8 0 1,0 63.01,50 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M61.8,48.6 A1.4,1.4 0 1,0 61.81,48.6 Z" />
+
+    <!-- Rosy cheeks -->
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M36,56 C36,54 41,54 41,56 C41,58 36,58 36,56 Z" />
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M65,56 C65,54 70,54 70,56 C70,58 65,58 65,56 Z" />
+
+    <!-- Delicate button nose & sweet smile -->
+    <path
+        android:fillColor="#4A3531"
+        android:pathData="M50,55 C50,53.5 56,53.5 56,55 C56,57.5 54.5,58.5 53,58.5 C51.5,58.5 50,57.5 50,55 Z" />
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M48,61 C50,64 53,63 53,60 C53,63 56,64 58,61" />
+</vector>

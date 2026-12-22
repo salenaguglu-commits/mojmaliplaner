@@ -1,0 +1,91 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft sea wave beneath -->
+    <path
+        android:fillColor="#337EC8E3"
+        android:pathData="M18,86 C26,82 34,88 44,85 C54,82 64,88 74,85 C82,82 88,85 92,87 C84,92 28,92 18,86 Z" />
+
+    <!-- Golden spiral narwhal horn/tusk pointing up-left -->
+    <path
+        android:fillColor="#F6CA5E"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M34,42 L10,16 L41,35 Z" />
+    <!-- Spiral stripes on tusk -->
+    <path
+        android:strokeColor="#B88424"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M19,25 L23,22 M25,31 L30,27 M30,36 L36,32" />
+
+    <!-- Tail flukes -->
+    <path
+        android:fillColor="#7ABBE3"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M78,59 C87,51 94,43 96,49 C98,55 92,62 86,65 C93,67 98,74 92,77 C86,80 80,73 76,67 Z" />
+
+    <!-- Chubby pastel blue narwhal body -->
+    <path
+        android:fillColor="#8AC7EB"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M25,58 C24,41 37,32 54,34 C71,36 82,47 83,61 C83,72 71,79 54,79 C36,79 25,72 25,58 Z" />
+
+    <!-- Cream wavy belly -->
+    <path
+        android:fillColor="#F0F9FF"
+        android:pathData="M28,64 C35,61 42,65 50,63 C58,61 65,65 73,63 C74,73 65,77 53,77 C39,77 29,73 28,64 Z" />
+
+    <!-- Subtle dorsal speckles -->
+    <path
+        android:fillColor="#62A3CE"
+        android:pathData="M56,42 A3,2 0 1,0 56.01,42 Z" />
+    <path
+        android:fillColor="#62A3CE"
+        android:pathData="M65,46 A2.4,1.8 0 1,0 65.01,46 Z" />
+    <path
+        android:fillColor="#62A3CE"
+        android:pathData="M48,39 A2.2,1.6 0 1,0 48.01,39 Z" />
+
+    <!-- Cute side flipper -->
+    <path
+        android:fillColor="#7ABBE3"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:strokeLineJoin="round"
+        android:pathData="M51,68 C54,76 62,80 65,76 C68,72 62,66 56,65 Z" />
+
+    <!-- Glossy eye -->
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M39,54 A3.8,3.8 0 1,0 39.01,54 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37.8,52.6 A1.4,1.4 0 1,0 37.81,52.6 Z" />
+
+    <!-- Rosy cheek & happy smile -->
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M43,59 C43,57 49,57 49,59 C49,61 43,61 43,59 Z" />
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:strokeLineCap="round"
+        android:pathData="M31,61 C34,64 38,64 41,62" />
+
+    <!-- Cute water droplets / sparkles -->
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M56,22 C56,17 61,17 61,22 C61,25 58.5,27 58.5,27 C58.5,27 56,25 56,22 Z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M24,14 L25.5,17.5 L29,19 L25.5,20.5 L24,24 L22.5,20.5 L19,19 L22.5,17.5 Z" />
+</vector>

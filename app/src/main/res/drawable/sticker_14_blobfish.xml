@@ -1,0 +1,90 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Deep-sea squishy shadow -->
+    <path
+        android:fillColor="#30F48FB1"
+        android:pathData="M18,86 C18,80 90,80 90,86 C90,92 18,92 18,86 Z" />
+
+    <!-- Floppy translucent-pink side fins -->
+    <path
+        android:fillColor="#F49CB0"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:strokeLineJoin="round"
+        android:pathData="M23,60 C12,59 9,67 14,72 C19,76 26,72 28,67 Z" />
+    <path
+        android:fillColor="#F49CB0"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:strokeLineJoin="round"
+        android:pathData="M85,60 C96,59 99,67 94,72 C89,76 82,72 80,67 Z" />
+
+    <!-- Squishy melted gelatinous pastel-pink blobfish body -->
+    <path
+        android:fillColor="#F9B8C7"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M54,27 C73,27 84,39 87,56 C90,71 84,84 68,84 C59,84 56,82 54,82 C52,82 49,84 40,84 C24,84 18,71 21,56 C24,39 35,27 54,27 Z" />
+
+    <!-- Glossy jelly forehead sheen -->
+    <path
+        android:fillColor="#FFDFE7"
+        android:pathData="M40,35 C47,32 61,32 68,36 C61,37 47,37 40,35 Z" />
+
+    <!-- Iconic comically wide droopy frown -->
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M30,72 C37,63 71,63 78,72" />
+
+    <!-- Iconic giant bulbous squishy blobfish nose! -->
+    <path
+        android:fillColor="#F49DB1"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M44,50 C44,44 64,44 64,50 C67,56 67,66 54,66 C41,66 41,56 44,50 Z" />
+    <path
+        android:fillColor="#FFD4DE"
+        android:pathData="M49,51 C51,49 56,49 58,51 C55,52 51,52 49,51 Z" />
+
+    <!-- Cute tiny glossy eyes peeking beside the big nose -->
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M36,51 A3.6,3.6 0 1,0 36.01,51 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34.8,49.7 A1.3,1.3 0 1,0 34.81,49.7 Z" />
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M72,51 A3.6,3.6 0 1,0 72.01,51 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70.8,49.7 A1.3,1.3 0 1,0 70.81,49.7 Z" />
+
+    <!-- Cute rosy cheeks -->
+    <path
+        android:fillColor="#EE829E"
+        android:pathData="M28,58 C28,56 35,56 35,58 C35,60 28,60 28,58 Z" />
+    <path
+        android:fillColor="#EE829E"
+        android:pathData="M73,58 C73,56 80,56 80,58 C80,60 73,60 73,58 Z" />
+
+    <!-- Tiny deep-sea bubbles -->
+    <path
+        android:fillColor="#D4F1FF"
+        android:strokeColor="#64B5F6"
+        android:strokeWidth="1.4"
+        android:pathData="M82,25 A4,4 0 1,0 82.01,25 Z" />
+    <path
+        android:fillColor="#E5F7FF"
+        android:strokeColor="#64B5F6"
+        android:strokeWidth="1.2"
+        android:pathData="M24,22 A3,3 0 1,0 24.01,22 Z" />
+</vector>

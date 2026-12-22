@@ -18,7 +18,9 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
 import androidx.compose.animation.togetherWith
+import androidx.annotation.DrawableRes
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -71,8 +73,10 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -249,9 +253,10 @@ fun PetsScreen(
                 val typeId = "PET_${animal.id}"
 
                 PetTamagotchiCard(
-                    petName = "$displayName ${animal.emoji}",
+                    petName = displayName,
                     petType = typeId,
                     petEmoji = animal.emoji,
+                    petDrawableRes = animal.drawableRes,
                     petColor = SoftGold,
                     actions = listOf("HRANA", "VODA", "MAZENJE", "IGRA"),
                     actionLabels = if (isSerbia) listOf("Nahrani 🍖", "Daj vodu 💧", "Pomazi 💖", "Igra 🎾") else listOf("Feed 🍖", "Water 💧", "Cuddle 💖", "Play 🎾"),
@@ -365,6 +370,7 @@ fun PetTamagotchiCard(
     petName: String,
     petType: String,
     petEmoji: String,
+    @DrawableRes petDrawableRes: Int? = null,
     petColor: Color,
     actions: List<String>,
     actionLabels: List<String>,
@@ -507,7 +513,18 @@ fun PetTamagotchiCard(
                                 border = BorderStroke(1.5.dp, petColor)
                             ) {
                                 Box(contentAlignment = Alignment.Center) {
-                                    Text(text = petEmoji, fontSize = 30.sp)
+                                    if (petDrawableRes != null) {
+                                        Image(
+                                            painter = painterResource(id = petDrawableRes),
+                                            contentDescription = petName,
+                                            contentScale = ContentScale.Fit,
+                                            modifier = Modifier
+                                                .size(46.dp)
+                                                .padding(2.dp)
+                                        )
+                                    } else {
+                                        Text(text = petEmoji, fontSize = 30.sp)
+                                    }
                                 }
                             }
 

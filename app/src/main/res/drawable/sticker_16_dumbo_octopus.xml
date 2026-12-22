@@ -1,0 +1,98 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft sea glow -->
+    <path
+        android:fillColor="#2AFFA084"
+        android:pathData="M22,89 C22,84 86,84 86,89 C86,94 22,94 22,89 Z" />
+
+    <!-- Signature two cute floppy Dumbo ear-fins! -->
+    <path
+        android:fillColor="#FF9678"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M31,38 C17,33 10,20 17,15 C24,10 35,20 39,32 Z" />
+    <path
+        android:fillColor="#FFC4B2"
+        android:pathData="M29,34 C21,30 16,23 20,20 C24,18 31,24 34,31 Z" />
+
+    <path
+        android:fillColor="#FF9678"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M77,38 C91,33 98,20 91,15 C84,10 73,20 69,32 Z" />
+    <path
+        android:fillColor="#FFC4B2"
+        android:pathData="M79,34 C87,30 92,23 88,20 C84,18 77,24 74,31 Z" />
+
+    <!-- Round bell-shaped peach-coral Dumbo body + stubby webbed tentacle skirt -->
+    <path
+        android:fillColor="#FFA488"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M54,23 C73,23 83,37 83,55 C83,64 89,70 86,77 C83,83 75,83 71,78 C67,85 59,86 54,80 C49,86 41,85 37,78 C33,83 25,83 22,77 C19,70 25,64 25,55 C25,37 35,23 54,23 Z" />
+
+    <!-- Soft warm bell highlight -->
+    <path
+        android:fillColor="#FFD0C0"
+        android:pathData="M41,31 C47,28 57,28 63,31 C57,33 47,33 41,31 Z" />
+
+    <!-- Little suction-cup scallop dots near bottom edge -->
+    <path
+        android:fillColor="#FFD0C0"
+        android:pathData="M31,75 A2.6,2.6 0 1,0 31.01,75 Z" />
+    <path
+        android:fillColor="#FFD0C0"
+        android:pathData="M45,78 A2.6,2.6 0 1,0 45.01,78 Z" />
+    <path
+        android:fillColor="#FFD0C0"
+        android:pathData="M63,78 A2.6,2.6 0 1,0 63.01,78 Z" />
+    <path
+        android:fillColor="#FFD0C0"
+        android:pathData="M77,75 A2.6,2.6 0 1,0 77.01,75 Z" />
+
+    <!-- Big sparkling kawaii eyes -->
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M41,51 A4.6,4.6 0 1,0 41.01,51 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39.5,49.2 A1.7,1.7 0 1,0 39.51,49.2 Z" />
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M67,51 A4.6,4.6 0 1,0 67.01,51 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65.5,49.2 A1.7,1.7 0 1,0 65.51,49.2 Z" />
+
+    <!-- Rosy cheeks & tiny happy smile -->
+    <path
+        android:fillColor="#F06D90"
+        android:pathData="M32,59 C32,56.5 39,56.5 39,59 C39,61.5 32,61.5 32,59 Z" />
+    <path
+        android:fillColor="#F06D90"
+        android:pathData="M69,59 C69,56.5 76,56.5 76,59 C76,61.5 69,61.5 69,59 Z" />
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M48,59 C51,63 57,63 60,59" />
+
+    <!-- Floating bubbles -->
+    <path
+        android:fillColor="#D4F1FF"
+        android:strokeColor="#64B5F6"
+        android:strokeWidth="1.3"
+        android:pathData="M54,12 A3.2,3.2 0 1,0 54.01,12 Z" />
+    <path
+        android:fillColor="#E5F7FF"
+        android:strokeColor="#64B5F6"
+        android:strokeWidth="1.2"
+        android:pathData="M88,48 A2.5,2.5 0 1,0 88.01,48 Z" />
+</vector>

@@ -1,0 +1,105 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Perched branch -->
+    <path
+        android:fillColor="#8C5E3C"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M14,76 L96,70 L97,79 L15,85 Z" />
+    <path
+        android:fillColor="#6CC064"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.9"
+        android:pathData="M86,70 C90,61 98,60 100,66 C96,70 91,71 86,70 Z" />
+
+    <!-- Playful pink chameleon tongue darting out left! -->
+    <path
+        android:strokeColor="#F06292"
+        android:strokeWidth="4.0"
+        android:strokeLineCap="round"
+        android:pathData="M27,54 C19,53 14,50 10,45" />
+    <path
+        android:fillColor="#F06292"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.6"
+        android:pathData="M10,45 A3.5,3.5 0 1,0 10.01,45 Z" />
+
+    <!-- Tightly spiraled curly chameleon tail -->
+    <path
+        android:fillColor="#4FC08D"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M68,58 C82,58 92,48 90,37 C88,28 78,26 73,33 C69,39 74,47 80,45 C83,44 83,39 79,38 C76,37 76,41 78,42" />
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:strokeLineCap="round"
+        android:pathData="M80,45 C84,43 84,38 79,37 C76,37 75,41 78,42" />
+
+    <!-- High-arched vibrant chameleon body -->
+    <path
+        android:fillColor="#62CA7C"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M28,44 C34,27 56,24 70,35 C80,43 81,59 71,65 C60,71 39,69 30,61 C25,57 25,50 28,44 Z" />
+
+    <!-- Colorful color-changing stripes along its arched back! -->
+    <path
+        android:fillColor="#48B8B0"
+        android:pathData="M45,30 C49,37 50,48 47,58 L53,58 C56,48 55,37 51,29 Z" />
+    <path
+        android:fillColor="#FFE066"
+        android:pathData="M57,31 C61,39 62,49 59,58 L64,58 C67,49 66,40 62,33 Z" />
+
+    <!-- Iconic triangular chameleon helmet crest (casque) & head -->
+    <path
+        android:fillColor="#74D688"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M24,45 C25,36 33,27 42,24 C45,32 45,42 44,53 C42,60 32,62 25,58 C21,55 22,50 24,45 Z" />
+
+    <!-- Clinging mitten-shaped chameleon feet gripping branch -->
+    <path
+        android:fillColor="#62CA7C"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:strokeLineJoin="round"
+        android:pathData="M40,64 L37,77 L45,77 L47,65 Z" />
+    <path
+        android:fillColor="#62CA7C"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.3"
+        android:strokeLineJoin="round"
+        android:pathData="M62,64 L60,76 L68,76 L69,63 Z" />
+
+    <!-- Signature circular turret eye! -->
+    <path
+        android:fillColor="#B2F08C"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.2"
+        android:pathData="M34,43 A7,7 0 1,0 34.01,43 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,43 A4.2,4.2 0 1,0 34.01,43 Z" />
+    <path
+        android:fillColor="#2D1F1B"
+        android:pathData="M33.2,43 A2.3,2.3 0 1,0 33.21,43 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32.3,41.9 A0.9,0.9 0 1,0 32.31,41.9 Z" />
+
+    <!-- Happy smile -->
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.1"
+        android:strokeLineCap="round"
+        android:pathData="M25,54 C29,56 35,55 38,53" />
+</vector>

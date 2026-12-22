@@ -15,6 +15,7 @@ import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectDragGestures
@@ -73,7 +74,9 @@ import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -308,7 +311,14 @@ fun StickerAlbumScreen(
                             contentAlignment = Alignment.Center
                         ) {
                             if (isUnlocked) {
-                                Text(text = animal.emoji, fontSize = 40.sp)
+                                Image(
+                                    painter = painterResource(id = animal.drawableRes),
+                                    contentDescription = if (isSerbia) animal.nameSr else animal.nameEn,
+                                    contentScale = ContentScale.Fit,
+                                    modifier = Modifier
+                                        .size(64.dp)
+                                        .padding(top = 6.dp)
+                                )
                                 Text(
                                     text = "#${animal.id}",
                                     style = MaterialTheme.typography.labelSmall,
@@ -384,11 +394,16 @@ fun StickerAlbumScreen(
                     }
 
                     Box(
-                        modifier = Modifier.size(140.dp),
+                        modifier = Modifier.size(144.dp),
                         contentAlignment = Alignment.Center
                     ) {
                         SunburstGlow(color = accent, modifier = Modifier.fillMaxSize())
-                        Text(text = animal.emoji, fontSize = 90.sp)
+                        Image(
+                            painter = painterResource(id = animal.drawableRes),
+                            contentDescription = if (isSerbia) animal.nameSr else animal.nameEn,
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier.size(118.dp)
+                        )
                     }
 
                     Text(
@@ -532,9 +547,14 @@ fun StickerAlbumScreen(
                                             color = BlackCharcoal
                                         )
                                     }
+                                    Spacer(modifier = Modifier.height(6.dp))
+                                    Image(
+                                        painter = painterResource(id = animal.drawableRes),
+                                        contentDescription = if (isSerbia) animal.nameSr else animal.nameEn,
+                                        contentScale = ContentScale.Fit,
+                                        modifier = Modifier.size(124.dp)
+                                    )
                                     Spacer(modifier = Modifier.height(8.dp))
-                                    Text(text = animal.emoji, fontSize = 96.sp)
-                                    Spacer(modifier = Modifier.height(10.dp))
                                     Text(
                                         text = if (isSerbia) animal.nameSr else animal.nameEn,
                                         style = MaterialTheme.typography.titleLarge,

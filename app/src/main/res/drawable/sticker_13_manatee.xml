@@ -1,0 +1,108 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft sea water glow & wavy seagrass -->
+    <path
+        android:fillColor="#3078C5E8"
+        android:pathData="M14,85 C14,79 94,79 94,85 C94,91 14,91 14,85 Z" />
+    <path
+        android:fillColor="#63B87A"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M16,86 C14,76 19,68 23,64 C24,71 21,79 22,86 Z" />
+    <path
+        android:fillColor="#79CA8E"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M24,86 C25,77 30,72 33,70 C32,76 29,81 29,86 Z" />
+
+    <!-- Wide rounded paddle tail (distinctive manatee feature!) -->
+    <path
+        android:fillColor="#879EB0"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M72,58 C84,54 96,59 95,69 C94,78 82,81 71,74 Z" />
+
+    <!-- Plump gentle blue-gray sea cow body -->
+    <path
+        android:fillColor="#97AEBF"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.6"
+        android:strokeLineJoin="round"
+        android:pathData="M21,54 C21,36 37,29 56,33 C73,37 82,49 80,64 C78,76 66,82 49,81 C32,80 21,70 21,54 Z" />
+
+    <!-- Soft pale-blue underbelly -->
+    <path
+        android:fillColor="#C6D6E2"
+        android:pathData="M31,66 C34,60 44,58 55,60 C65,62 71,68 69,75 C65,80 54,80 44,78 C35,76 30,72 31,66 Z" />
+
+    <!-- Subtle skin wrinkle crease on back -->
+    <path
+        android:strokeColor="#6F8698"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M56,41 C59,45 60,50 58,54" />
+
+    <!-- Rounded squishy whiskered manatee snout -->
+    <path
+        android:fillColor="#A7BDCE"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M14,56 C14,47 22,44 30,47 C36,49 38,56 35,63 C32,68 23,69 17,65 C15,63 14,60 14,56 Z" />
+    <!-- Cute split upper lip & whisker dots -->
+    <path
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.1"
+        android:strokeLineCap="round"
+        android:pathData="M23,58 L23,63 C20,65 18,64 17,62 M23,63 C26,65 29,64 31,62" />
+    <path
+        android:fillColor="#4A3531"
+        android:pathData="M19,53 A1.3,1.3 0 1,0 19.01,53 Z" />
+    <path
+        android:fillColor="#4A3531"
+        android:pathData="M26,53 A1.3,1.3 0 1,0 26.01,53 Z" />
+    <path
+        android:fillColor="#5B7080"
+        android:pathData="M18,59 A1.0,1.0 0 1,0 18.01,59 Z" />
+    <path
+        android:fillColor="#5B7080"
+        android:pathData="M29,59 A1.0,1.0 0 1,0 29.01,59 Z" />
+
+    <!-- Chunky front flipper -->
+    <path
+        android:fillColor="#879EB0"
+        android:strokeColor="#4A3531"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M43,66 C41,75 45,84 52,83 C58,82 57,72 52,66 Z" />
+
+    <!-- Kind glossy eye & rosy cheek -->
+    <path
+        android:fillColor="#3A2622"
+        android:pathData="M37,48 A3.5,3.5 0 1,0 37.01,48 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35.9,46.8 A1.3,1.3 0 1,0 35.91,46.8 Z" />
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M39,55 C39,53 45,53 45,55 C45,57 39,57 39,55 Z" />
+
+    <!-- Gentle water bubbles -->
+    <path
+        android:fillColor="#D4F1FF"
+        android:strokeColor="#64B5F6"
+        android:strokeWidth="1.4"
+        android:pathData="M25,26 A4,4 0 1,0 25.01,26 Z" />
+    <path
+        android:fillColor="#E5F7FF"
+        android:strokeColor="#64B5F6"
+        android:strokeWidth="1.2"
+        android:pathData="M33,19 A2.5,2.5 0 1,0 33.01,19 Z" />
+</vector>
